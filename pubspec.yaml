@@ -1,0 +1,38 @@
+name: facebook
+description: A new Flutter project
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.5 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+  provider: ^6.1.5
+  video_player: ^2.11.1
+  webview_flutter: ^4.13.1
+  smooth_video_progress: ^0.0.4
+  carousel_slider: 5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/reactions/
+    - assets/images/user/
+    - assets/images/post/
+    - assets/images/story/
+    - assets/videos/
+    - assets/images/menu/
+    - assets/images/nav/
